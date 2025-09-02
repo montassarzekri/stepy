@@ -1,0 +1,40 @@
+name: stepy
+description: A robust pedometer plugin for Android and iOS. Access daily step counts with built-in background persistence and a simplified API.
+version: 0.0.1
+homepage: https://github.com/montassarzekri/stepy
+repository: https://github.com/montassarzekri/stepy
+issue_tracker: https://github.com/montassarzekri/stepy/issues
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.stepy
+        pluginClass: StepyPlugin
+      ios:
+        pluginClass: StepyPlugin
+
+topics:
+  - pedometer
+  - steps
+  - health
+  - fitness
+  - sensors
+# screenshots:
+#   - description: 'Example showing step count stream.'
+#     path: example/screenshots/step_stream.png
+#   - description: 'Example showing daily step retrieval.'
+#     path: example/screenshots/daily_steps.png
