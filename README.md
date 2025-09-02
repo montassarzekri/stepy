@@ -132,7 +132,7 @@ _(This feature is planned for future versions based on the plugin's roadmap.)_
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit issues or pull requests on the [GitHub repository](https://github.com/your_github_username/stepy).
+Contributions are welcome! Please feel free to submit issues or pull requests on the [GitHub repository](https://github.com/montassarzekri/stepy).
 
 ## License
 
